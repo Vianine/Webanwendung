@@ -5,8 +5,8 @@
 Zuerst habe ich einen neuen Projektordner für die Webanwendung erstellt:
 
 ```bash
-mkdir Webanwendung
-cd Webanwendung
+mkdir Webanwendungsprojekt
+cd Webanwendungsprojekt
 ```
 
 Anschließend habe ich ein neues Git-Repository initialisiert:
@@ -18,7 +18,7 @@ git init
 Danach habe ich eine README.md-Datei erstellt:
 
 ```bash
-touch README.mdgi
+touch README.md
 ```
 
 Die Datei wurde dem Repository hinzugefügt:
@@ -49,8 +49,6 @@ Folgende Einträge wurden hinzugefügt:
 *.log
 *.tmp
 node_modules/
-dist/
-.vscode/
 ```
 
 Dadurch werden Log-Dateien, temporäre Dateien, installierte Abhängigkeiten sowie Entwicklungsumgebungsdateien von Git ignoriert.
@@ -60,26 +58,26 @@ Dadurch werden Log-Dateien, temporäre Dateien, installierte Abhängigkeiten sow
 Zunächst habe ich einen Entwicklungsbranch erstellt:
 
 ```bash
-git branch develop
+git branch develop-Branch
 ```
 
 Danach habe ich zu diesem Branch gewechselt:
 
 ```bash
-git switch develop
+git switch develop-Branch
 ```
 
 Für die Implementierung der Login-Funktion wurde ein Feature-Branch erstellt:
 
 ```bash
-git switch -c feature-login
+git switch -c login-Funktionalität
 ```
 
 Zwischen den Branches kann mit folgendem Befehl gewechselt werden:
 
 ```bash
-git switch develop
-git switch feature-login
+git switch develop-Branch
+git switch login-Funktionalität
 ```
 
 ## d) Merging durchführen
@@ -87,13 +85,13 @@ git switch feature-login
 Nach Abschluss der Login-Funktion wurde zunächst zum develop-Branch gewechselt:
 
 ```bash
-git switch develop
+git switch develop-Branch
 ```
 
-Danach wurde der Feature-Branch zusammengeführt:
+Danach wurde der login-Funktionalität  zusammengeführt:
 
 ```bash
-git merge feature-login
+git merge login-Funktionalität
 ```
 
 Falls Konflikte auftreten, müssen die betroffenen Dateien manuell bearbeitet werden. Anschließend werden die Änderungen gespeichert und erneut committet:
@@ -110,13 +108,13 @@ Auf GitHub wurde ein neues Repository erstellt.
 Danach wurde das lokale Repository mit GitHub verbunden:
 
 ```bash
-git remote add origin https://github.com/Benutzername/Webanwendung.git
+git remote add origin https://github.com/Vianine/Webanwendung
 ```
 
 Der develop-Branch wurde anschließend auf GitHub hochgeladen:
 
 ```bash
-git push -u origin develop
+git push -u origin develop-Branch
 ```
 
 Dadurch wurde die lokale Entwicklung mit dem Remote-Repository synchronisiert.
